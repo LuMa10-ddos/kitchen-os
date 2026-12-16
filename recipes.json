@@ -1,4 +1,5 @@
 [
+      {[
   {
     "id": "loaded-baked-sweet-potato-spinach",
     "number": "001",
@@ -15,9 +16,48 @@
       "Spinat",
       "Vegetarisch"
     ],
-    "notes": "Angepasste Version ohne Zwiebeln und ohne Champignons. Der Dip besteht hauptsächlich aus Spinat, dazu kommt etwas Avocado für Cremigkeit. Die Mengen für Dip und Toppings sind Startwerte und können nach dem ersten Kochen angepasst werden.",
+    "notes": "Angepasste Version ohne Zwiebeln und ohne Champignons. Der Dip besteht hauptsächlich aus Spinat; etwas Avocado sorgt für Cremigkeit. Die Mengen für Dip und Toppings sind Startwerte und können nach dem ersten Kochen angepasst werden.",
     "ingredients": [
+      { "amount": 2, "unit": "große", "name": "Süßkartoffeln" },
+      { "amount": 60, "unit": "g", "name": "veganer Reibekäse" },
+      { "amount": 150, "unit": "g", "name": "frischer Babyspinat" },
+      { "amount": 0.5, "unit": "Stück", "name": "Avocado" },
+      { "amount": 4, "unit": "EL", "name": "veganer Kokosjoghurt" },
+      { "amount": 2, "unit": "TL", "name": "Pesto" },
+      { "amount": 2, "unit": "TL", "name": "Zitronensaft" },
+      { "amount": 2, "unit": "TL", "name": "Olivenöl für den Dip" },
+      { "amount": 200, "unit": "g", "name": "gekochte Kichererbsen" },
+      { "amount": 2, "unit": "TL", "name": "Olivenöl zum Braten der Kichererbsen" },
+      { "amount": 2, "unit": "EL", "name": "Granatapfelkerne" },
+      { "amount": 2, "unit": "TL", "name": "Pinienkerne" },
+      { "amount": 2, "unit": "Stängel", "name": "frische Petersilie" },
+      { "amount": 0, "unit": "", "name": "Salz und schwarzer Pfeffer" }
+    ],
+    "steps": [
       {
+        "text": "Backofen auf 200 °C vorheizen. Die Süßkartoffeln waschen, rundum mit einer Gabel einstechen, jeweils in angefeuchtetes Backpapier wickeln und auf einem Blech 40 bis 45 Minuten weich backen.",
+        "minutes": 45
+      },
+      {
+        "text": "Kichererbsen gut abtropfen lassen und trocken tupfen. In einer Pfanne mit Olivenöl knusprig braten und mit Salz und Pfeffer würzen. Pinienkerne in einer trockenen Pfanne kurz anrösten und beiseitestellen.",
+        "minutes": 8
+      },
+      {
+        "text": "Babyspinat waschen und trocken schleudern. Zusammen mit Avocado, Kokosjoghurt, Pesto, Zitronensaft und Olivenöl fein und cremig pürieren. Mit Salz und Pfeffer abschmecken. Bei Bedarf esslöffelweise etwas Wasser zugeben, bis ein cremiger, gut löffelbarer Dip entsteht.",
+        "minutes": 5
+      },
+      {
+        "text": "Die fertigen Süßkartoffeln längs aufschneiden und das Innere mit einer Gabel leicht auflockern. Den veganen Reibekäse direkt auf die heißen Schnittflächen geben, damit er leicht anschmilzt. Den Käse nicht in den Dip einrühren.",
+        "minutes": 2
+      },
+      {
+        "text": "Die Spinat-Avocado-Creme auf bzw. neben den Süßkartoffeln verteilen. Mit knusprigen Kichererbsen, Petersilie, Granatapfelkernen und gerösteten Pinienkernen garnieren und servieren.",
+        "minutes": 2
+      }
+    ]
+  }
+]
+
         "amount": 2,
         "unit": "große",
         "name": "Süßkartoffeln"
@@ -109,21 +149,6 @@
         "text": "Die Spinat-Avocado-Creme auf bzw. neben den Süßkartoffeln verteilen. Mit knusprigen Kichererbsen, Petersilie, Granatapfelkernen und gerösteten Pinienkernen garnieren und servieren.",
         "minutes": 2
       }
-    ]
-  }
-]
-
-      {"amount": 150, "unit": "ml", "name": "Schlagobers"},
-      {"amount": 35, "unit": "g", "name": "Parmesan, gerieben"},
-      {"amount": 1, "unit": "EL", "name": "Olivenöl"},
-      {"amount": 1, "unit": "TL", "name": "Paprikapulver"},
-      {"amount": 0, "unit": "", "name": "Salz und schwarzer Pfeffer"}
-    ],
-    "steps": [
-      {"text": "Pasta in reichlich gesalzenem Wasser al dente kochen. Vor dem Abgießen etwas Nudelwasser auffangen.", "minutes": 10},
-      {"text": "Hühnerbrust in mundgerechte Stücke schneiden, mit Salz, Pfeffer und Paprikapulver würzen. In einer heißen Pfanne mit Olivenöl goldbraun anbraten und herausnehmen.", "minutes": 6},
-      {"text": "Champignons in Scheiben schneiden und in derselben Pfanne kräftig anbraten. Schlagobers zugeben und kurz einköcheln lassen.", "minutes": 5},
-      {"text": "Huhn und Pasta zurück in die Pfanne geben. Parmesan und etwas Nudelwasser einrühren, bis eine cremige Sauce entsteht. Abschmecken und servieren.", "minutes": 4}
     ]
   }
 ]
