@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0D1012">
+  <meta name="description" content="KITCHEN OS, dein persönliches digitales Kochbuch.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>KITCHEN OS</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="KITCHEN OS Startseite"><span class="brand-mark">K</span><span>KITCHEN <b>OS</b></span></a>
+    <span class="top-note">PERSONAL RECIPE SYSTEM</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL COOKBOOK</p>
+        <h1>Cook with<br><em>intention.</em></h1>
+        <p class="hero-copy">Deine Rezepte. Klar strukturiert. Jederzeit griffbereit.</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>EST.</span><strong>2026</strong><small>THE KITCHEN LAB</small></div>
+    </section>
+
+    <section class="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2>Deine Rezepte <span id="recipe-count" class="count">00</span></h2></div>
+        <p class="collection-note">A personal archive of good food.</p>
+      </div>
+      <div class="controls">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Rezept suchen ..." autocomplete="off" aria-label="Rezepte suchen"></label>
+        <select id="category-filter" aria-label="Kategorie filtern"><option value="">Alle Kategorien</option></select>
+        <button id="favorites-filter" class="filter-btn" type="button" aria-pressed="false">♡ Favoriten</button>
+      </div>
+      <section id="recipe-grid" class="recipe-grid" aria-live="polite"></section>
+      <p id="empty-state" class="empty-state" hidden>Keine Rezepte gefunden. Passe deine Suche oder Filter an.</p>
+    </section>
+
+    <footer><span>KITCHEN OS <b>v0.1</b></span><span>BUILT FOR EVERYDAY COOKING</span></footer>
+  </main>
+
+  <dialog id="recipe-dialog" class="recipe-dialog" aria-label="Rezeptdetails"><div id="recipe-detail"></div></dialog>
+  <script src="./app.js" defer></script>
+</body>
+</html>
